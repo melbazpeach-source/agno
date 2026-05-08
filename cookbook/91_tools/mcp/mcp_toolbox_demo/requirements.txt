@@ -2,7 +2,7 @@
 #    uv pip compile pyproject.toml -o requirements.txt
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.15
+aiohttp==3.13.4
     # via toolbox-core
 aiosignal==1.4.0
     # via aiohttp
@@ -77,7 +77,7 @@ propcache==0.3.2
     # via
     #   aiohttp
     #   yarl
-pyasn1==0.6.1
+pyasn1==0.6.3
     # via
     #   pyasn1-modules
     #   rsa
@@ -93,15 +93,15 @@ pydantic-core==2.33.2
     # via pydantic
 pydantic-settings==2.10.1
     # via mcp
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via pydantic-settings
-python-multipart==0.0.20
+python-multipart==0.0.27
     # via mcp
 referencing==0.36.2
     # via
     #   jsonschema
     #   jsonschema-specifications
-requests==2.32.4
+requests==2.33.0
     # via toolbox-core
 rpds-py==0.26.0
     # via
@@ -135,7 +135,7 @@ typing-inspection==0.4.1
     # via
     #   pydantic
     #   pydantic-settings
-urllib3==2.5.0
+urllib3==2.6.3
     # via requests
 uvicorn==0.35.0
     # via mcp
