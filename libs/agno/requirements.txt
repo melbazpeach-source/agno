@@ -46,7 +46,7 @@ pydantic==2.10.4
     #   pydantic-settings
 pydantic-core==2.27.2
     # via pydantic
-pydantic-settings==2.7.1
+pydantic-settings==2.14.2
     # via agno (libs/agno/pyproject.toml)
 pygments==2.18.0
     # via rich
@@ -54,7 +54,7 @@ python-dotenv==1.0.1
     # via
     #   agno (libs/agno/pyproject.toml)
     #   pydantic-settings
-python-multipart==0.0.20
+python-multipart==0.0.31
     # via agno (libs/agno/pyproject.toml)
 pyyaml==6.0.2
     # via agno (libs/agno/pyproject.toml)
